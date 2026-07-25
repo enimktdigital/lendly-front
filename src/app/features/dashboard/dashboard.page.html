@@ -1,0 +1,28 @@
+<main class="dashboard-shell">
+  <header>
+    <div>
+      <p class="eyebrow">Lendly</p>
+      <h1>Base do sistema pronta</h1>
+    </div>
+    <button type="button" (click)="logout()">Sair</button>
+  </header>
+
+  <section class="status-card">
+    <span class="status-dot" aria-hidden="true"></span>
+    <div>
+      <h2>Autenticação validada</h2>
+      <p>
+        {{ currentUser()?.displayName }} ·
+        {{ currentUser()?.role === 'ADMIN' ? 'Administrador' : 'Financeiro' }}
+      </p>
+    </div>
+  </section>
+
+  <section class="notice">
+    <h2>Próxima fase</h2>
+    <p>
+      Clientes, anexos e permissões detalhadas serão implementados na Fase 2, conforme a ordem da
+      documentação técnica.
+    </p>
+  </section>
+</main>
